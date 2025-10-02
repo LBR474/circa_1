@@ -1,0 +1,74 @@
+#root {
+  width: 100vw;
+  height: 100vh;
+  /* margin: 0 auto; */
+  /* padding: 0.0rem; */
+  text-align: center;
+  background-image: url("/textures/black_marble_1.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+
+.center_page {
+  
+  /* border: 2px red solid; */
+  height: 100%;
+  width: 100%;
+}
+
+.canvasContainer {
+  /* border: 2px red dotted; */
+  height: 100%;
+  width: 30vw; /* fixed ratio */
+  background-color: #0052A4;
+  position: relative;
+  left: 0;
+}
+
+
+
+
+.container {
+  position: fixed;
+  top: 12%;
+  height: 80%;
+  width: 100%;
+  display: flex;            /* optional, if you want flex children */
+  align-items: center;
+  justify-content: center;
+ 
+}
+
+
+
